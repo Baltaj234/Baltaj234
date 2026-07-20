@@ -6,7 +6,7 @@ Developer
 
 I'm building a strong foundation in programming, software development, and systems design. I’ve worked with Python, Java, and web technologies like Flask, Node JS and Tailwind, and I enjoy applying my skills to hands-on projects, from full-stack web apps to data communications concepts. I’m passionate about problem-solving, learning through real-world coding exercises, and continuously improving both my technical and creative abilities.
 
-* 🌍  I'm based in Vancouver
+* 🌍  I'm based in Surrey, British Columbia
 * ✉️  You can contact me at [baltajbhandal@gmail.com](mailto:baltajbhandal@gmail.com)
 
 <p align="left">
